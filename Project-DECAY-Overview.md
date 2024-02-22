@@ -61,21 +61,19 @@ There is room for some dark humor, but generally the tone is meant to be pretty 
 
 At this point in time, we aren't positive what our tech stack should be. We know that we want it to be available online, so it will have to utilize either JavaScript or something else that can be compiled to Web Assembly. 
 
-### Potential Stack
+### Frontend
+- [React.js](https://react.dev/) for the user interface.
+- [TypeScript](https://www.typescriptlang.org/)
+- [Zustand](https://github.com/pmndrs/zustand) for state management.
 
-- **Frontend:**
-  - [React.js](https://react.dev/) for the user interface.
-  - [Zustand](https://github.com/pmndrs/zustand) for state management.
+### Backend
+- [Supabase](https://supabase.com/) with [GraphQL](https://graphql.org/) for API interactions and real-time notifications/events.
+- [TypeScript](https://www.typescriptlang.org/)
+- [PostgreSQL](https://www.postgresql.org/) for the database.
 
-- **Backend:**
-  - [Supabase](https://supabase.com/) with [GraphQL](https://graphql.org/) for API interactions and real-time notifications/events.
-  - [PostgreSQL](https://www.postgresql.org/) for the database.
-
-- **3rd Party Tools:**
-  - Google Maps APIs
-    - [Ground Overlay](https://developers.google.com/maps/documentation/javascript/groundoverlays)
-    - 
-
+### Third-Party Tools
+- Google Maps APIs
+  - [Ground Overlay](https://developers.google.com/maps/documentation/javascript/groundoverlays)
 
 ## Development Guidelines
 
