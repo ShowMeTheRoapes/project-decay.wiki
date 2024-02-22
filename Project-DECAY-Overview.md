@@ -71,6 +71,12 @@ At this point in time, we aren't positive what our tech stack should be. We know
   - [Supabase](https://supabase.com/) with [GraphQL](https://graphql.org/) for API interactions and real-time notifications/events.
   - [PostgreSQL](https://www.postgresql.org/) for the database.
 
+- **3rd Party Tools:**
+  - Google Maps APIs
+    - [Ground Overlay](https://developers.google.com/maps/documentation/javascript/groundoverlays)
+    - 
+
+
 ## Development Guidelines
 
 Establish coding and design guidelines to maintain consistency throughout the development process. This section can include information on code style, version control practices, and documentation standards.
