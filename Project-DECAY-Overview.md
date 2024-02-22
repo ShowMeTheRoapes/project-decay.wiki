@@ -88,13 +88,46 @@ Our development environment will be containerized for ease of development.
 
 ### Coding Standards
 
-All code will be automatically formatted and linted on file save. 
+1. All code will be automatically formatted and linted on file save.
+2. We will maintain test coverage of 90%.
+3. We will perform unit, integration, and end-to-end testing.
+4. Every line of code must come with a treat for Dre.
+   - A single Goldfish cracker will count as a single treat.
+5. We will follow normal variable and file naming conventions for [TypeScript](https://google.github.io/styleguide/tsguide.html) and [PostgreSQL](https://www.postgresql.org/docs/current/source-format.html).
+
+### Git Workflow
+
+The `main` branch will be the only long-lived branch in the repository. The current state of the staging environment will be represented by the most recent commit on the `main` branch. The production environment will be represented by the most recent tag on the `main` branch.
+
+#### Feature Branches
+
+Feature branches should be created for new enhancements or features being added to the system.
+
+Feature branches will meet the following naming convention: `feat/<Issue ID>_<Short Description>`
+
+#### Bugfix Branches
+
+Bugfix branches should be created for any work that is meant to correct a feature working differently than originally intended.
+
+Bugfix branches will meet the following naming convention: `fix/<Issue ID>_<Short Description>`
+
+#### Chore Branches
+
+Chore branches should be created for any work that is necessary for the maintenance of the project or for improving developer experience. Chores should not have any effect on end-users of the product itself.
+
+Chore branches will meet the following naming convention: `chore/<Issue ID>_<Short Description>`
+
+#### DevOps Branches
+
+DevOps branches should be created for any work that revolves around the deployment of code or CI/CD automations.
+
+DevOps branches will meet the following naming convention: `devops/<Issue ID>_<Short Description>`
 
 ### Deployment Strategy
 
 The frontend will be deployed as a static site in an AWS S3 bucket. The database and API will be deployed via Supabase.
 
-Deployments to the staging environment will happen automatically on merge to main. Deployments to the production environment will happen automatically on tag. We will use [semantic versioning](https://semver.org/) for our tags.
+Deployments to the staging environment will happen automatically on merge to `main`. Deployments to the production environment will happen automatically on tag. We will use [semantic versioning](https://semver.org/) for our tags.
 
 ## Roadmap
 
