@@ -69,17 +69,32 @@ At this point in time, we aren't positive what our tech stack should be. We know
 ### Backend
 - [Supabase](https://supabase.com/) with [GraphQL](https://graphql.org/) for API interactions and real-time notifications/events.
 - [TypeScript](https://www.typescriptlang.org/)
+- [Migraphile](https://github.com/Fireline-Science/migraphile) for database migrations.
 - [PostgreSQL](https://www.postgresql.org/) for the database.
 
 ### Third-Party Tools
 - Google Maps APIs
   - [Ground Overlay](https://developers.google.com/maps/documentation/javascript/groundoverlays)
+  - [Geocoding](https://developers.google.com/maps/documentation/geocoding/start)
+  - [Places](https://developers.google.com/maps/documentation/places/web-service)
 
 ## Development Guidelines
 
-Establish coding and design guidelines to maintain consistency throughout the development process. This section can include information on code style, version control practices, and documentation standards.
+Established coding and design guidelines to maintain consistency throughout the development process. This section will include information on code style, version control practices, and documentation standards.
 
-TODO
+### Development Environment
+
+Our development environment will be containerized for ease of development.
+
+### Coding Standards
+
+All code will be automatically formatted and linted on file save. 
+
+### Deployment Strategy
+
+The frontend will be deployed as a static site in an AWS S3 bucket. The database and API will be deployed via Supabase.
+
+Deployments to the staging environment will happen automatically on merge to main. Deployments to the production environment will happen automatically on tag. We will use [semantic versioning](https://semver.org/) for our tags.
 
 ## Roadmap
 
