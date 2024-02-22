@@ -65,7 +65,7 @@ At this point in time, we aren't positive what our tech stack should be. We know
 
 - **Frontend:**
   - [React.js](https://react.dev/) for the user interface.
-  - [Redux](https://redux.js.org/) for state management.
+  - [Zustand](https://github.com/pmndrs/zustand) for state management.
 
 - **Backend:**
   - [Supabase](https://supabase.com/) with [GraphQL](https://graphql.org/) for API interactions and real-time notifications/events.
