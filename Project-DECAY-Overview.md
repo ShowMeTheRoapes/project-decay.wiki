@@ -94,6 +94,7 @@ Our development environment will be containerized for ease of development.
 4. Every line of code must come with a treat for Dre.
    - A single Goldfish cracker will count as a single treat.
 5. We will follow normal variable and file naming conventions for [TypeScript](https://google.github.io/styleguide/tsguide.html) and [PostgreSQL](https://www.postgresql.org/docs/current/source-format.html).
+6. All functions will have a descriptive comment explaining what the functions and what the parameters are.
 
 ### Git Workflow
 
@@ -128,6 +129,18 @@ DevOps branches will meet the following naming convention: `devops/<Issue ID>_<S
 The frontend will be deployed as a static site in an AWS S3 bucket. The database and API will be deployed via Supabase.
 
 Deployments to the staging environment will happen automatically on merge to `main`. Deployments to the production environment will happen automatically on tag. We will use [semantic versioning](https://semver.org/) for our tags.
+
+### Pull Requests
+
+All code requires a pull request to be merged into `main`.
+
+Pull requests will:
+- automatically verify that code matches our style guide
+- automatically verify that test coverage meets our requirements
+- be squashed on merge in order to maintain a clean commit history
+- reference an issue that it is either contributing to or closing
+- include instructions for manual testing by reviewers
+- require a code review from at least one other contributor in order to maintain shared knowledge of the codebase
 
 ## Roadmap
 
